@@ -26,7 +26,7 @@ const items = [
 ];
 
 const mobileTabItems = [
-  { to: '/admin', label: 'Overview', icon: LayoutDashboard },
+  { to: '/admin', label: 'Overview', icon: LayoutDashboard, end: true },
   { to: '/admin/matches', label: 'Match control', icon: Radio },
   { to: '/admin/fixtures', label: 'Fixtures', icon: CalendarDays },
   { to: '/admin/teams', label: 'Teams', icon: Shield },

@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import { Link, Navigate, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Button } from '@/components/common/Button';
 import { Field, Input } from '@/components/common/Input';
 import { useAuth } from '@/contexts/AuthContext';

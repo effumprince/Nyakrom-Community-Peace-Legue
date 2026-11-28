@@ -16,7 +16,7 @@ const links = [
 ];
 
 const mobileTabItems = [
-  { to: '/', label: 'Home', icon: Home },
+  { to: '/', label: 'Home', icon: Home, end: true },
   { to: '/live', label: 'Live', icon: Flame },
   { to: '/standings', label: 'Table', icon: Trophy },
   { to: '/teams', label: 'Teams', icon: Users },
