@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Menu, Radio, X, Home, Flame, Calendar, Ticket, Trophy, Users, Hash } from 'lucide-react';
+import { Menu,  X, Home, Flame, Calendar, Ticket, Trophy, Users, Hash } from 'lucide-react';
 import { ConfigBanner } from '@/components/common/EmptyState';
 import { useAuth } from '@/contexts/AuthContext';
 
@@ -33,11 +33,11 @@ export function PublicLayout() {
       <header className="sticky top-0 z-40 border-b border-line bg-ink-950/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
           <Link to="/" className="flex items-center gap-2">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-live/15 text-live">
+            {/* <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-live/15 text-live">
               <Radio size={18} />
-            </span>
+            </span> */}
             <div>
-              <div className="font-display text-lg uppercase leading-none tracking-wide">CPL</div>
+              <div className="font-display text-lg uppercase leading-none tracking-wide">AGONA NYAKROM</div>
               <div className="text-[10px] uppercase tracking-[0.2em] text-slate-400">Community Peace League</div>
             </div>
           </Link>
